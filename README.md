@@ -12,7 +12,7 @@ What it does:
 
 note: exact target coordinates and working data / file paths are intentionally **de-identified**
 
-All scripts here use one single project root, `PROJECT_DIRECTORY`. Replace it as needed
+All scripts here use one single project root, `PROJECT_DIRECTORY`.
 
 ## Requirements
 
